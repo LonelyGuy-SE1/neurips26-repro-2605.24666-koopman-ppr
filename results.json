@@ -1,0 +1,9 @@
+{
+  "claim_id": "2605.24666/table-1",
+  "reported": 0.3,
+  "measured": 0.2946,
+  "tolerance": 0.04,
+  "entrypoint": "code/ramachandran_run.py",
+  "hardware": "8 CPU",
+  "runtime_min": 30
+}
